@@ -7,13 +7,13 @@ export default function Home() {
 
   // 💡 未來你只需要改這裡的資料，網頁就會自動更新
   const profile = {
-    name: "林威辰(Limerence LIN)",
-    title: isDevMode ? "Full-Stack Developer / Maker" : "資工系學習者 / 數位創作者",
-    bio: "熱衷於將創意轉化為程式碼。無論是硬體監測還是前端設計，我享受從零到一的過程。",
+    name: "王小明 (你的名字)",
+    title: isDevMode ? "Junior Web Developer / Hardware Enthusiast" : "資工系轉考生 / 科技創作者",
+    bio: "我對程式開發充滿熱忱，目前專注於 Next.js 與硬體監測技術。這是我為了展現技術實力而親手打造的數位空間。",
     links: [
-      { name: "Instagram", url: "#", color: "from-purple-500 to-pink-500" },
-      { name: "GitHub", url: "#", color: "from-gray-700 to-gray-900" },
-      { name: "Resume", url: "#", color: "from-blue-500 to-cyan-500" },
+      { name: "Instagram", url: "你的IG網址", color: "from-purple-500 to-pink-500" },
+      { name: "GitHub", url: "你的GitHub網址", color: "from-gray-700 to-gray-900" },
+      { name: "學業計畫書", url: "#", color: "from-blue-500 to-cyan-500" },
     ]
   };
 
